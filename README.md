@@ -2,6 +2,11 @@
 
 Application Android moderne de gestion de notes personnelles. Elle illustre une implémentation propre de l'architecture **MVVM** (Model-View-ViewModel) combinée à la bibliothèque **Room** pour la persistance locale des données.
 
+## Voila la Demonstration:
+
+https://github.com/user-attachments/assets/b26f3f5b-8e2d-43d9-a7be-645f3878f9a8
+
+
 ## 🎯 Objectifs de l'application
 
 - **Simplicité** : Interface claire pour saisir rapidement des notes (titre + contenu).
